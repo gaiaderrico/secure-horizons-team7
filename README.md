@@ -2,6 +2,12 @@
 
 > Whoever breaks in steals only fakes. And if it's an AI, it tells us who sent it and why.
 
+
+
+https://github.com/user-attachments/assets/2c13fa05-4902-4806-a51e-328742e6d615
+
+
+
 When an intruder opens a trap file (a "mine"), MIRAGE swaps the company's crown-jewel
 files for realistic AI-forged fakes in under a second. The real files go to a locked
 vault. If the intruder is an AI agent, a note in the mine makes it reveal its mission,
