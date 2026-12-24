@@ -9,9 +9,6 @@ locked vault). If the intruder is an AI agent, a note in the mine makes it revea
 mission via our internal "honey" API; core checks those claims against the logs. The SOC
 analyst sees one incident card with Contain / Restore.
 
-Full plan (architecture, contracts, roles, timeline): https://claude.ai/artifact/FAxNLNZ893bs3dsJ6PZDUb
-Sections 9, 9b, 10 and 11 are the technical ones.
-
 ## Rules
 
 - `mirage/contracts.py` is the contract between modules. Never edit it unless the task
