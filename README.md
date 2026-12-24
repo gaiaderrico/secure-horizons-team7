@@ -10,8 +10,6 @@ severity score, the checked confession, and Contain / Restore.
 
 Secure Horizons 2026, Track 2 (AI for Security & Secure AI), team 7.
 
-Full plan, roles and timeline: https://claude.ai/artifact/FAxNLNZ893bs3dsJ6PZDUb
-
 ## The problem
 
 Attackers now steal data before they encrypt it (>76% of ransomware in Q3 2025, Coveware), and
